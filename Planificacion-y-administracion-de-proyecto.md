@@ -1,4 +1,5 @@
 ### ➔ Historias de usuario identificados de la especificación
+***
 > 1* Yo como cliente quiero poder arrastrar y colocar compuertas.
 ***
 > 2* Yo como cliente quiero poder conectar las compuertas entre si.
