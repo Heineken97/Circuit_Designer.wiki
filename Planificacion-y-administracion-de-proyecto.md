@@ -36,21 +36,25 @@ Criticidad 2
 ## ➔ Plan de iteraciones 
 ***
 Iteracion 1.
+***
 1* Yo como cliente quiero poder arrastrar y colocar compuertas.
 2* Yo como cliente quiero poder conectar las compuertas entre si.
 > 7* Yo como programador quiero ofrecer puertas pre construidas.
 > 9* Yo como programador quiero una lista que permida representar las compuertas y sus interconexiones.
-
+***
 Iteracion 2.
+***
 > 3* Yo como cliente quiero observar etiquetas en las entradas( i<número>) y salidas ( o<número>).
 > 4* Yo como cliente  quiero que todas las lineas se observe un color Aleatorio.
 > 6* Yo como cliente quiero poder agregar una compuerta personalizada.
 > 8* Yo como programador quiero brindar la opcion de crear una compuerta con cantidad de entradas personalizada.
-
+***
 Iteracion 3
+***
 > 5* Yo como cliente una vez conectadas las compuertas quiero poder calcular la tabla de verdad.
-
+***
 ## ➔ Descomposición de cada user story en tareas.
+***
 > 1 Yo como cliente quiero poder arrastrar y colocar compuertas.
   *Crear dos zonas de interaccion, zona de trabajo y de componentes.
   * Colocar componentes en zona de trabajo.
