@@ -1,1 +1,1 @@
-Welcome to the Proyecto1 wiki!
+Welcome to the Proyecto1 by Joseph Jimenez!
