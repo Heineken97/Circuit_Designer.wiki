@@ -1,0 +1,1 @@
+Problemas en forma de bugs de github
