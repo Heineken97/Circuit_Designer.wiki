@@ -1,2 +1,0 @@
-> CircuitDesigner es un proyecto para el curso de Algoritmos y Estructuras de Datos I. El programa es una aplicacion desktop que  permite la edición de diagramas lógicos construidos a partir de compuertas lógicas ofrecidas por el sistema y otras pre-construidas por los mismos usuarios.
-***
